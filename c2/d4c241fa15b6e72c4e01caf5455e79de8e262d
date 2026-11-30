@@ -1,0 +1,15 @@
+dev-docs/analytics/adplus.md
+  h_b10a6fa61d3936 5
+  h_b10a6fa61d3936 1-4,6-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c2d4c241fa15b6e72c4e01caf5455e79de8e262d",
+  "prompts": {},
+  "humans": {
+    "h_b10a6fa61d3936": {
+      "author": "TCCDENIZ <cansin.deniz@turkcell.com.tr>"
+    }
+  }
+}
